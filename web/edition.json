@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "edition": "2024–25",
+  "checked": "2026-12-17",
+  "rowCount": 20486,
+  "sourceUrl": "https://open.canada.ca/data/en/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4",
+  "sources": [
+    {
+      "id": "dairy",
+      "label": "Dairy",
+      "commodity": "Dairy products // Produits laitiers",
+      "modified": "2026-06-12T12:15:00.388772",
+      "url": "https://open.canada.ca/data/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4/resource/191775b7-63d9-43b8-a5a7-6360c8474a32/download/dairy-products-produits-laitiers-2024_2025.csv",
+      "rowCount": 2982,
+      "distinctRows": 2828,
+      "sha256": "9f41f2f6ad0f9429d1f7a49552b5579f47e3f271bb406d6fb42fc204c4227d57",
+      "contentSha256": "7681335be161905dc6a631f4c7fd0290e49c4860ab0e2d92176d1986ac037134"
+    },
+    {
+      "id": "eggs",
+      "label": "Eggs",
+      "commodity": "Eggs and egg products // Œufs et produits d'œufs",
+      "modified": "2026-06-12T12:16:01.537211",
+      "url": "https://open.canada.ca/data/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4/resource/f2503c71-b9a0-4bc8-8b22-bafbeddb1adf/download/egg-and-egg-products-ufs-et-produits-dufs-2024_2025.csv",
+      "rowCount": 1173,
+      "distinctRows": 957,
+      "sha256": "ea10edcc58df73542b3cc6d818b91bfc9864807764b8d82a251a0176f6248b6e",
+      "contentSha256": "9adc017ddc4d7ee91c0e66c7004147bc503e57a4a6b2270a47c1cc603d5e49f4"
+    },
+    {
+      "id": "seafood",
+      "label": "Fish & seafood",
+      "commodity": "Fish and seafood products // Poisson et des produits de la mer",
+      "modified": "2026-06-12T12:16:49.665102",
+      "url": "https://open.canada.ca/data/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4/resource/56522538-c7a2-492d-a91f-599b4bf8608d/download/fish-and-seafood-products-poisson-et-produits-de-la-mer-2024_2025.csv",
+      "rowCount": 4368,
+      "distinctRows": 2931,
+      "sha256": "d2696fe2a5980d7de91ab9dd6a3f574bb730f566c07d2277d53d1a04a5945eb3",
+      "contentSha256": "ec5874da225d9ef356cdddcf228de5af58c73a9f574aa000cab9cc19ff08f631"
+    },
+    {
+      "id": "meat",
+      "label": "Meat & poultry",
+      "commodity": "Red meat and poultry products // Produits de viande et de volaille",
+      "modified": "2026-06-12T12:18:01.070248",
+      "url": "https://open.canada.ca/data/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4/resource/0bca14e8-1466-4921-a675-639b0d9bd661/download/red-meat-and-poultry-products-produits-de-viande-rouge-et-de-volaille-2024_2025.csv",
+      "rowCount": 8270,
+      "distinctRows": 5997,
+      "sha256": "5106025923a1aab6e71c6a23541b6756599b82dc470be99a9c773dae20151e65",
+      "contentSha256": "29c5bf0c0ed5b34f3e06719b970af3f94170f717f300466c9619ae2639960c46"
+    },
+    {
+      "id": "processed",
+      "label": "Processed fruit & vegetables",
+      "commodity": "Processed fruit and vegetable products // Produits de fruits et légumes transformés",
+      "modified": "2026-06-12T12:21:03.056662",
+      "url": "https://open.canada.ca/data/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4/resource/6d30c419-a45a-4b84-9cbc-de4225e53f52/download/processed-fruit-and-vegetable-products-produits-de-fruits-et-legumes-transformes-2024_2025.csv",
+      "rowCount": 196,
+      "distinctRows": 153,
+      "sha256": "46794bf6b0cc3fde9c686b6e471defff942301ab3209770dc9217d611996d4da",
+      "contentSha256": "15191712c1e13e24b0a90e61417781b192ecc3c2590620042ce2fe9d482a8b7e"
+    },
+    {
+      "id": "fresh",
+      "label": "Fresh fruit & vegetables",
+      "commodity": "Fresh fruits and vegetables // Fruits et légumes frais",
+      "modified": "2026-06-12T12:19:55.335824",
+      "url": "https://open.canada.ca/data/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4/resource/f7c6dc64-c460-4c3a-b7e7-f98520620064/download/fresh-fruit-and-vegetables-fruits-et-legumes-frais-2024_2025.csv",
+      "rowCount": 3497,
+      "distinctRows": 2913,
+      "sha256": "0ccee1d27c779081752d8a99679e94b2798db3fc368ad6111f996b89e5869543",
+      "contentSha256": "5cf2db97f7b2ebf796e0b981447db1be8fcf1e3f96e5d517e181389a16b1ced7"
+    }
+  ],
+  "fields": [
+    "Commodity",
+    "Sample Plan Number",
+    "Sample Plan Program",
+    "Domestic and/or Import",
+    "Product vs. Environmental",
+    "Sample Plan Description",
+    "System ID",
+    "Job Laboratory Number",
+    "Inspection Sample Number",
+    "Date Sampled YYYY/MM/DD",
+    "Country of Origin",
+    "Production Practice",
+    "Product Type",
+    "Analysis Type",
+    "Method Number",
+    "Analysis Description",
+    "Result",
+    "Unit",
+    "Analysis Assessment"
+  ]
+}

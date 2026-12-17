@@ -1,16 +1,15 @@
-"""Exercise the built starter at a project subpath in Chromium."""
+"""Exercise the built site under its deployment subpath."""
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import csv
+import os
 import shutil
 import tempfile
-import sys
 import threading
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-from build import build
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -18,76 +17,86 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
+def exercise(browser, url, shots):
+    page = browser.new_page(viewport={'width':1280,'height':1024})
+    errors = []
+    page.on('pageerror',lambda e: errors.append(str(e)))
+    page.route('**/assets/tool-metrics.js',lambda route: route.fulfill(content_type='text/javascript', body=''))
+    page.goto(url)
+    elem = page.locator
+    expect(elem('#headline')).to_have_text('Pasteurized Milk Cheese')
+    expect(elem('#base')).to_contain_text('2,179 results')
+    expect(elem('#status-1 b')).to_have_text('20')
+    page.screenshot(path=shots/'desktop.png')
+    elem('#tests button').filter(has_text='E. coli count').click()
+    expect(elem('#base')).to_contain_text('538 results')
+    elem('#status-1').click()
+    expect(elem('#recordTitle')).to_contain_text('15')
+    elem('#list summary').first.click()
+    expect(elem('#list dl').first).to_contain_text('Method')
+    elem('#next').click()
+    expect(elem('#range')).to_have_text('9–15 of 15')
+    elem('#prev').click()
+    with page.expect_download() as download:
+        elem('#csv').click()
+    with download.value.path().open(encoding='utf-8-sig', newline='') as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 15 and all(x['Analysis Assessment'].startswith('Unsatisfactory') for x in rows)
+    assert all(x['Analysis Description'].startswith('E. coli count') for x in rows)
+    page.reload()
+    expect(elem('#recordTitle')).to_contain_text('15')
+    elem('#reset').click()
+    expect(elem('#base')).to_contain_text('18,541')
+    page.go_back()
+    expect(elem('#recordTitle')).to_contain_text('15')
+    elem('#group').select_option('meat')
+    expect(elem('#base')).to_contain_text('7,087')
+    expect(elem('#subject')).to_have_text('Sampling plan')
+    elem('#choice').select_option(index=1)
+    expect(elem('#note')).to_contain_text('omits product')
+    elem('#kind').select_option('Environmental')
+    expect(elem('#base')).to_contain_text('1,945')
+    elem('#group').select_option('meat')
+    expect(elem('#base')).to_contain_text('1,183')
+    page.set_viewport_size({'width':390,'height':844})
+    page.goto(url+'#food=Lettuce')
+    expect(elem('#base')).to_contain_text('659 results')
+    page.evaluate('scrollTo(0,0)')
+    page.screenshot(path=shots/'mobile.png')
+    elem('[data-food="Oyster"]').click()
+    expect(elem('#base')).to_contain_text('1,270 results')
+    elem('#origin').select_option(index=1)
+    assert elem('#origin').input_value() in elem('#headline').inner_text()
+    for width in [320,360,390,510,740,950,1280]:
+        page.set_viewport_size({'width':width,'height':844})
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'), width
+    page.goto(url+'#food=%3Cimg%3E')
+    expect(elem('#warning')).to_be_visible()
+    assert elem('img').count() == 0
+    page.route('**/ledger.json',lambda route: route.fulfill(body='{}',content_type='application/json'))
+    page.reload()
+    expect(elem('#loading')).to_contain_text('Couldn’t load')
+    expect(elem('#explorer')).to_be_hidden()
+    assert not errors, errors
+
+
 def main():
-    screenshots = ROOT / "browser-checks"
-    screenshots.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory() as temporary:
-        shutil.copytree(ROOT / "dist", Path(temporary) / "example-tool")
-        example = Path(temporary) / "preset-fixture"
-        example.mkdir()
-        shutil.copytree(ROOT / "web", example / "web")
-        shutil.copytree(ROOT / "examples/common-pages", example / "common-pages")
-        for name in ("tool.json", "README.md"):
-            shutil.copyfile(ROOT / name, example / name)
-        build(example)
-        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=temporary))
-        threading.Thread(target=server.serve_forever, daemon=True).start()
+    shots = ROOT / 'browser-checks'
+    shots.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory() as folder:
+        shutil.copytree(ROOT/'dist',Path(folder)/'foodlabledger')
+        server = ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=folder))
+        threading.Thread(target=server.serve_forever,daemon=True).start()
         try:
             with sync_playwright() as p:
-                browser = p.chromium.launch()
-                page = browser.new_page(viewport={"width": 1280, "height": 1000})
-                errors = []
-                page.on("pageerror", lambda error: errors.append(str(error)))
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
-                assert page.locator("#input").input_value() == "Halifax\nLangley\nHalifax\nVancouver"
-                assert page.locator("#output").input_value() == "Halifax\nLangley\nVancouver"
-                assert "1 duplicate removed" in page.locator("#status").inner_text()
-                page.locator("#input").fill('<img src=x onerror="alert(1)">\n<img src=x onerror="alert(1)">')
-                assert page.locator("#output").input_value() == '<img src=x onerror="alert(1)">'
-                assert page.locator("img").count() == 0
-                page.locator("#clear").click()
-                assert page.locator("#output").input_value() == ""
-                assert "Paste one item per line" in page.locator("#status").inner_text()
-                page.locator("#sample").click()
-                assert page.locator("#output").input_value() == "Halifax\nLangley\nVancouver"
-                page.screenshot(path=str(screenshots / "desktop.png"), full_page=True)
-                page.set_viewport_size({"width": 390, "height": 844})
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
-                assert page.locator("#input").bounding_box()["y"] < 844
-                assert page.locator("#output").input_value() == "Halifax\nLangley\nVancouver"
-                assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
-                page.screenshot(path=str(screenshots / "mobile.png"), full_page=True)
-                page.goto(f"http://127.0.0.1:{server.server_port}/preset-fixture/dist/remove-duplicate-cities/")
-                assert page.locator("#output").input_value() == "Vancouver\nHalifax\nCharlottetown"
-                page.locator("#input").fill("Surrey\nSurrey\nOttawa")
-                assert page.locator("#output").input_value() == "Surrey\nOttawa"
-                page.get_by_role("button", name="Restore example").click()
-                assert page.locator("#output").input_value() == "Vancouver\nHalifax\nCharlottetown"
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
-                for mode in ("light", "dark"):
-                    page.emulate_media(color_scheme=mode)
-                    for theme in ("forest", "clay", "orchid", "lagoon", "cobalt"):
-                        ratios = page.evaluate("""theme => {
-                          document.documentElement.dataset.theme = theme;
-                          function luminance(rgb) {
-                            const values = rgb.match(/[0-9]+/g).slice(0,3).map(n => n/255)
-                              .map(c => c <= .04045 ? c/12.92 : ((c+.055)/1.055)**2.4);
-                            return .2126*values[0]+.7152*values[1]+.0722*values[2];
-                          }
-                          return [['body','body'],['#status','section'],['#input','#input'],['#sample','#sample']]
-                            .map(([fg,bg]) => {
-                              const a=luminance(getComputedStyle(document.querySelector(fg)).color);
-                              const b=luminance(getComputedStyle(document.querySelector(bg)).backgroundColor);
-                              return (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
-                            });
-                        }""", theme)
-                        assert min(ratios) >= 4.5, (theme, mode, ratios)
-                assert not errors, errors
+                browser = p.chromium.launch(executable_path=os.getenv('CHROME_BIN'))
+                exercise(browser,f'http://127.0.0.1:{server.server_port}/foodlabledger/',shots)
                 browser.close()
-            print("Browser checks passed: project subpath, sample, clear, safe text and mobile layout")
         finally:
             server.shutdown()
+            server.server_close()
+    print('Food Lab Ledger browser checks passed.')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

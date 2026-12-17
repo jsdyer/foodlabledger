@@ -54,7 +54,7 @@ class BuildTests(unittest.TestCase):
     def test_common_pages_are_opt_in_and_preserve_root_search_title_and_stats(self):
         self.edit(id="example", url="/example/", source="https://github.com/jsdyer/example")
         build(self.root)
-        route = self.root / "dist/remove-duplicate-cities/index.html"
+        route = self.root / "dist/lettuce/index.html"
         self.assertFalse(route.exists())
         entry = self.root / "web/index.html"
         entry.write_text(re.sub(r"<title>.*?</title>", "<title>Custom search title · CoolCode</title>",
@@ -63,16 +63,16 @@ class BuildTests(unittest.TestCase):
         build(self.root)
         root = (self.root / "dist/index.html").read_text()
         self.assertIn("<title>Custom search title · CoolCode</title>", root)
-        self.assertIn('href="./remove-duplicate-cities/"', root)
+        self.assertIn('href="./lettuce/"', root)
         self.assertIn('rel="canonical" href="https://coolcode.ca/example/"', root)
         page = route.read_text()
-        self.assertIn("<title>Remove duplicate cities from a list · CoolCode</title>", page)
-        self.assertIn('rel="canonical" href="https://coolcode.ca/example/remove-duplicate-cities/"', page)
-        self.assertIn('src="../app.mjs"', page)
+        self.assertIn("<title>Explore CFIA lettuce testing · CoolCode</title>", page)
+        self.assertIn('rel="canonical" href="https://coolcode.ca/example/lettuce/"', page)
+        self.assertIn('href="../style.css"', page)
         self.assertIn('data-tool-id="example"', page)
         self.assertEqual(page.count('data-coolcode-commitments'), 1)
         self.assertIn('src="/assets/tool-metrics.js"', page)
-        self.assertIn("Vancouver\nHalifax\nCharlottetown</textarea>", page)
+        self.assertIn("../#food=Lettuce", page)
 
     def test_rejects_invalid_common_page_paths_and_collisions(self):
         directory = self.root / "common-pages"
@@ -89,6 +89,7 @@ class BuildTests(unittest.TestCase):
             build(self.root)
 
     def test_navigation_on_nested_pages_is_independent_of_counting(self):
+        self.edit(id="example", url="/example/", source="https://github.com/another-owner/example")
         folder = self.root / "web" / "records"
         folder.mkdir()
         for name, markup in {

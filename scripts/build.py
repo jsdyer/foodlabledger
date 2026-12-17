@@ -9,6 +9,7 @@ import tempfile
 from urllib.parse import urlsplit
 
 from navigation import finish_navigation
+from ledger import check_snapshot
 from search_metadata import add_search_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -93,7 +94,16 @@ def render_page(page, tool, asset_prefix):
         page = page.replace(placeholder, markup if on_coolcode else "")
     if re.search(r"\{\{[A-Z_]+\}\}", page):
         raise ValueError("Unresolved template placeholder in web/index.html")
-    return add_search_metadata(page, tool)
+    source = "https://open.canada.ca/data/en/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4"
+    dataset = {
+        "@type": "Dataset", "@id": source, "url": source,
+        "name": "CFIA National Microbiological Monitoring Program Data - 2024/2025",
+        "description": "Product and environmental monitoring results from six CFIA commodity files.",
+        "creator": {"@type": "Organization", "name": "Canadian Food Inspection Agency"},
+        "temporalCoverage": "2024-04-01/2025-03-31",
+        "license": "https://open.canada.ca/en/open-government-licence-canada/",
+    }
+    return add_search_metadata(page, tool, category="EducationalApplication", datasets=[dataset])
 
 
 def build(root=ROOT):
@@ -107,6 +117,7 @@ def build(root=ROOT):
     with tempfile.TemporaryDirectory(prefix="coolcode-tool-") as temporary:
         stage = Path(temporary) / "site"
         shutil.copytree(web, stage)
+        check_snapshot(stage)
         index = stage / "index.html"
         page = index.read_text(encoding="utf-8")
         common = read_common_pages(root)

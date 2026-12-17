@@ -1,16 +1,25 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
+  "id": "foodlabledger",
+  "title": "Food Lab Ledger",
+  "description": "Explore Canadian Food Inspection Agency lab results by food, test and origin. See what the lab measured and how CFIA assessed it.",
+  "category": "disclosures",
+  "tags": [
+    "food",
+    "CFIA",
+    "laboratory",
+    "inspection",
+    "Salmonella",
+    "Listeria",
+    "microbiology",
+    "Canada"
+  ],
   "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "url": "/foodlabledger/",
+  "source": "https://github.com/jsdyer/foodlabledger",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "20,486 published results from six Canadian Food Inspection Agency monitoring files, April 2024 to March 2025."
   }
 }

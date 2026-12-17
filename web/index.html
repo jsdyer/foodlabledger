@@ -1,40 +1,122 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="cobalt">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
+  <title>Food Lab Ledger | Explore Canadian food testing results · CoolCode</title>
+  <link rel="icon" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
   {{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
   <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
+  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions</a></header>
+  <main id="main" data-no-coolcode-discovery>
+    <div class="mast">
+      <div>
+        <p class="eyebrow">Canada <span>·</span> April 2024 – March 2025</p>
+        <h1>{{TITLE}}</h1>
+        <p class="intro">{{DESCRIPTION}}</p>
+        {{COMMITMENTS}}
       </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
+      <svg viewBox="0 0 305 175" aria-hidden="true" class="still">
+        <ellipse cx="151" cy="151" rx="137" ry="13" fill="#e8dbd2"/>
+        <g stroke="#3b1f48" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+          <path fill="#ffc950" d="M21 143V91l98-34q28 12 31 42v48Z"/>
+          <path fill="#ffde8f" d="M21 91l98-34q28 12 31 42Z"/>
+          <g fill="#f79258"><circle cx="51" cy="118" r="8"/><circle cx="101" cy="111" r="5"/><ellipse cx="96" cy="82" rx="12" ry="5"/></g>
+          <path fill="#fff" d="M153 29v49l-34 58q-9 15 10 15h91q16 0 9-15l-35-58V29Z"/>
+          <path fill="#64c8b6" d="M142 97q14-7 30 0t34 0l23 39q7 15-9 15h-91q-19 0-10-15Z"/>
+          <rect x="146" y="19" width="56" height="12" rx="6" fill="#98dfcf"/>
+          <path d="M178 51h14m-8 13h8m-14 13h14"/>
+          <circle cx="157" cy="114" r="6" fill="#fff"/><circle cx="177" cy="129" r="4" fill="#fff"/>
+          <path fill="#ff806c" d="M246 95q32-7 40 20c9 36-44 51-68 26q-21-26 8-44Z"/>
+          <path fill="#72c595" d="M242 99l-18-14 18 3 11-16 2 18 15-3-14 14 1 12Z"/>
+          <path d="M226 115q-5 6-2 12" stroke="#fff2da"/>
+          <g fill="none"><path d="M89 16v22m-11-11h22M229 45h12m-6-6v12"/></g>
+        </g>
+      </svg>
+    </div>
+    <noscript><p>Enable JavaScript to explore lab results or use the CFIA files below.</p></noscript>
+    <p id="loading" role="status" hidden>Loading 20,486 published results…</p>
+    <div id="explorer" hidden>
+      <section class="picker" aria-label="Choose results">
+        <div class="presets">
+          <strong>Try a food</strong>
+          <button id="reset">All foods</button>
+          <button id="share">Copy link</button>
+          <span role="status" id="message"></span>
+        </div>
+        <div class="fields">
+          <label>Sample source<select id="kind"></select></label>
+          <label>Category<select id="group"></select></label>
+          <label><span id="subject">Food</span><select id="choice"></select></label>
+          <label>Country of origin<select id="origin"></select></label>
+        </div>
+        <p id="note" hidden></p>
+        <p id="warning" role="alert" hidden>Some filters in the link were unavailable. Check the selection below.</p>
+      </section>
+      <div class="summary">
+        <h2 id="headline"></h2>
+        <p id="finding" aria-live="polite"></p>
+        <p>Each result is one published row. Some rows repeat and one sample can have several tests. These counts cannot measure your risk of illness.</p>
+      </div>
+      <div class="charts">
+        <section class="tests">
+          <h3>What did the lab test for?</h3>
+          <p id="testHint">Select a test to see how CFIA assessed its results.</p>
+          <div id="tests" aria-label="Results by test"></div>
+          <button id="moreTests">More tests</button>
+        </section>
+        <section class="assessment">
+          <h3>How did CFIA assess it?</h3>
+          <p id="base"></p>
+          <div id="statuses" aria-label="Filter records by CFIA assessment"></div>
+          <p class="caption" id="meaning"></p>
+          <details>
+            <summary>What do these labels mean?</summary>
+            <p>CFIA assessed each analysis. Satisfactory means it met the criteria applied. Unsatisfactory means it fell outside them.</p>
+            <p>Investigative flags a result for investigation. No Decision means CFIA gives no verdict in this file. Both are counted separately.</p>
+          </details>
+        </section>
+      </div>
+      <section class="records" aria-labelledby="recordTitle">
+        <div class="heading">
+          <h2 id="recordTitle" tabindex="-1">Lab records</h2>
+          <button id="csv">Download matching CSV ↓</button>
+        </div>
+        <div id="active"></div>
+        <details class="guide">
+          <summary>How to read a lab result</summary>
+          <p><b>&lt;5 CFU/g</b> means fewer than five colony-forming units per gram. The exact count is unknown. <b>MPN</b> means most probable number, a statistical estimate. The amount tested matters, so keep the unit with the result.</p>
+          <p><b>Not detected</b> applies to the portion examined with that method. Limits differ between methods. We keep CFIA’s original limits and never substitute zero.</p>
+        </details>
+        <div id="list"></div>
+        <div class="pager"><button id="prev">← Previous</button><span role="status" id="range"></span><button id="next">Next →</button></div>
+      </section>
+    </div>
+    <section class="source">
+      <h2>Where the numbers come from</h2>
+      <p>CFIA’s <a href="https://open.canada.ca/data/en/dataset/8375c1c5-b5dd-48c6-b4c1-7074c56cc3c4">National Microbiological Monitoring Program</a> published 18,541 food results and 1,945 results from processing environments for 2024–25. Inspectors sample selected products and facilities. Retail shelves may look very different.</p>
+      <details><summary>All six source files and how we counted</summary>
+        <ul id="files"></ul>
+        <p>Samples date from April 1, 2024 to March 31, 2025. CFIA updated these files June 12, 2026. We checked this fixed edition on December 17, 2026.</p>
+        <p>We preserve all 20,486 rows, including 4,707 repeats of identical rows. The files cannot tell us which repeats represent separate analyses. Some inspection numbers are missing. We avoid counting unique samples or comparing safety across countries or foods.</p>
+        <p>The CSV export includes the original bilingual values with English headers. Blank product types reflect a missing column in the meat file. Text beginning with a spreadsheet formula character gets a protective apostrophe.</p>
+        <p>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada/">Open Government Licence – Canada</a>.</p>
+      </details>
     </section>
+    <aside>
+      <strong>Looking for a specific product?</strong>
+      These historical results cannot identify recalled packages.
+      <a href="https://coolcode.ca/recallradar/?issuer=CFIA#charts">Check CFIA recalls →</a>
+      <a href="https://coolcode.ca/foodlicence/">Look up a food licence →</a>
+    </aside>
     <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
+    <p class="privacy">Your filters stay in this browser and in any link you share. Filtering and CSV creation run on your device.</p>
   </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
+  <footer>By Jeffrey Dyer · <a href="https://coolcode.ca/">CoolCode.ca</a> · {{ISSUE_LINK}}</footer>
 </body>
 </html>
