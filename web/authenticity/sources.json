@@ -1,0 +1,104 @@
+{
+  "fish": {
+    "label": "Fish",
+    "question": "Did the species match the label?",
+    "url": "https://open.canada.ca/data/dataset/2b90a0be-250f-4b8c-b27d-25dad7d01895/resource/2c989938-7efd-4ae4-852b-dae47b0186d4/download/2024-25_fish-poisson.csv",
+    "sha256": "b35627adf60ba11a028a888f1cb1a48d2099d268c748d3992948df464f4af89b",
+    "headers": [
+      "Sample # - No d'échantillon",
+      "Sampled at - Échantillonnage à",
+      "Sampled From – Lieu d’échantillonnage",
+      "Origin / Foreign State of Origin",
+      "Origine / État étranger d'origine ",
+      "Declared Common Name",
+      "Nom Commun Déclaré",
+      "Species Declared on the Label - Espèce déclarée sur l'étiquette",
+      "Sample Assessment - Évaluation d'échantillon"
+    ]
+  },
+  "meat": {
+    "label": "Meat",
+    "question": "Did the species match the label?",
+    "url": "https://open.canada.ca/data/dataset/f932316e-6b74-4fb4-a6ce-43ea6a2aa4c3/resource/e433b773-db27-479b-b24d-486f99495b5d/download/2024-25_meat-viande.csv",
+    "sha256": "d5dcf3872d8d60ed454163430b2fdb4d5b22c1bda5ff733b56735d64956a9c6a",
+    "headers": [
+      "Sample # - No d'échantillon",
+      "Sampled at - Échantillonné à",
+      "Sampled From - Lieu d'échantillonnage",
+      "Origin or Foreign State of Origin",
+      "Origine ou état étranger d'origine",
+      "Declared Common Name",
+      "Nom commun déclaré",
+      "Species Declared on the Label",
+      "Espèce(s) déclarée(s) sur l'étiquette",
+      "Sample Assessment - Évaluation de l'échantillon"
+    ]
+  },
+  "juice": {
+    "label": "Fruit juice",
+    "question": "Was juice diluted or mixed with other juices, sugars, acids or dyes?",
+    "url": "https://open.canada.ca/data/dataset/f6b046b4-0308-479c-a05d-8cb1ff0237ae/resource/af6045fd-ee70-49c7-86f3-ebc78001c269/download/2024-25_fruit_juice-jus_de_fruits.csv",
+    "sha256": "b45032325cae553e49ba3148f6ddeb6c7d6c9c6888bd7d1527d3c19dcee3ee4f",
+    "headers": [
+      "Sample # - No d'échantillon",
+      "Sampled at - Échantillonné à ",
+      "Sampled From - Lieu d'échantillonnage",
+      "Origin or Foreign State of Origin",
+      "Origine ou état étranger d'origine",
+      "Product Name",
+      "Nom du produit",
+      "Sample Assessment - Évaluation de l'échantillon",
+      "Notes",
+      "Remarques "
+    ]
+  },
+  "honey": {
+    "label": "Honey",
+    "question": "Were sugars from other sources added?",
+    "url": "https://open.canada.ca/data/dataset/7ecfee4c-b6f5-45f8-9fd4-16976f55f8d9/resource/61d62cc8-e413-4626-aa66-884cdfc64b11/download/dai_-_honey-miel.csv",
+    "sha256": "49f23e90ec120eaef4f657f952f25bb436d3f68e1740842248f44f7eb9b2d6e0",
+    "headers": [
+      "Sample # - No. d'échantillon",
+      "Sampled at - Échantillonnage à",
+      "Sampled From - Lieu d'échantillonnage",
+      "Origin / Foreign State of Origin",
+      "Origine / État étranger d'origine",
+      "Declared Floral Source",
+      "Source florale déclarée",
+      "Calculated C4 Sugar Addition % - Addition de sucre C4 calculé %",
+      "SIRA Assessment - Évaluation d'ARIS",
+      "NMR Assessment - Évaluation de RMN",
+      "Sample Assessment - Évaluation de l'échantillon"
+    ]
+  },
+  "olive-oil": {
+    "label": "Olive oil",
+    "question": "Did the oil meet its grade claim and show the expected composition?",
+    "url": "https://open.canada.ca/data/dataset/7320b4ee-39d1-4bc2-a7fe-74259ec162d1/resource/0e9d7be8-9d77-484a-a923-4a3a60daac44/download/2024-25_olive_oil-huile-dolive.csv",
+    "sha256": "3ce63e21737d4938d770e879010c8830eea014dd1ba172239d37d02ba48a5a8e",
+    "headers": [
+      "Sample # - No d'échantillon",
+      "Sampled From - Lieu d'échantillonnage",
+      "Declared Origin or Dealer Location",
+      "Origine ou principal lieu d'affaire déclaré",
+      "Product Name",
+      "Nom du produit",
+      "Sample Assessment - Évaluation de l'échantillon"
+    ]
+  },
+  "cheese": {
+    "label": "Grated hard cheese",
+    "question": "Was cellulose above the permitted amount?",
+    "url": "https://open.canada.ca/data/dataset/471bf93a-1f62-46c8-8ffd-9c874e557a7c/resource/5b33dce2-531b-4424-873c-6e48f51cda63/download/2024-25__-hard_grated_cheese-fromages_a_pate_dure_rapes.csv",
+    "sha256": "c648f8615ea6586b9b92607e554027cac7ad93ad889f494a2556276f2bb18967",
+    "headers": [
+      "Sample # - No d'échantillon",
+      "Sampled at - Échantillonnage à",
+      "Sampled From - Lieu d'échantillonnage",
+      "Origin or Foreign State of Origin",
+      "Origine ou état étranger d'origine",
+      "Product Name - Nom du produit",
+      "Sample Assessment - Évaluation de l'échantillon"
+    ]
+  }
+}

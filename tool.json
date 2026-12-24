@@ -1,7 +1,7 @@
 {
   "id": "foodlabledger",
   "title": "Food Lab Ledger",
-  "description": "Explore Canadian Food Inspection Agency lab results by food, test and origin. See what the lab measured and how CFIA assessed it.",
+  "description": "Explore Canadian food lab results by product, test and origin. Check fish labels and see what inspectors found in six foods.",
   "category": "disclosures",
   "tags": [
     "food",
@@ -11,7 +11,11 @@
     "Salmonella",
     "Listeria",
     "microbiology",
-    "Canada"
+    "Canada",
+    "food authenticity",
+    "species substitution",
+    "fish",
+    "food fraud"
   ],
   "icon": "scan-search",
   "url": "/foodlabledger/",
@@ -20,6 +24,6 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "20,486 published results from six Canadian Food Inspection Agency monitoring files, April 2024 to March 2025."
+    "detail": "CFIA, April 2024 to March 2025. Explore 20,486 microbiology results and 540 targeted authenticity samples from six CSVs, plus two report summaries."
   }
 }

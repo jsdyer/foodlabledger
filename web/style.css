@@ -150,3 +150,8 @@ main>aside a {color:var(--leaf);font-weight:680;display:inline-block;margin-righ
   #base,.assessment p.caption,.assessment summary {color:black}
   #list details,.charts section {break-inside:avoid}
 }
+
+.lab-tabs {display:flex;gap:.4rem;margin:0 0 16px;align-items:stretch}
+.lab-tabs a {display:grid;align-items:center;font-weight:700;text-align:center;padding:10px 16px;border:1px solid var(--wine);border-radius:13px;line-height:1.25}
+.lab-tabs [aria-current] {background:var(--wine);color:var(--cream);text-decoration:none}
+@media(max-width:500px){.lab-tabs a {font-size:.88rem;padding:.5rem .7rem}}

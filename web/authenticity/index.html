@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <title>Did the fish match its label? Food authenticity results · Food Lab Ledger</title>
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./samples.css">
+  <script type="module" src="./app.mjs"></script>
+  {{VISIT_COUNTER}}
+</head>
+<body data-tool-id="{{TOOL_ID}}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a href="../">← Food Lab Ledger</a><a href="{{SOURCE_URL}}">Source &amp; instructions</a></header>
+  <main id="main" data-no-coolcode-discovery>
+    <div class="mast">
+      <div>
+        <p class="eyebrow">CFIA · Targeted sampling · April 2024 – March 2025</p>
+        <h1>{{TITLE}}</h1>
+        <p class="intro">Pick a food to see how inspectors checked its label. Each mark represents one sample.</p>
+        {{COMMITMENTS}}
+      </div>
+      <svg class="still" viewBox="0 0 280 134" aria-hidden="true">
+        <g fill="none" stroke="#412247" stroke-width="4" stroke-linejoin="round">
+          <path fill="#77dac4" d="M224 62Q146 -17 61 65L17 34L19 99L61 73Q141 154 224 62Z"/>
+          <path fill="#ffc967" d="M109 86L133 122L156 96M86 45L121 9L157 33M149 65L106 55L116 76Z"/>
+          <path d="M164 41Q139 65 166 96M80 55q-11 10 0 20M92 53q-11 10 0 20"/>
+          <circle cx="187" cy="56" r="6" fill="#412247"/>
+          <path d="M215 72q-7 5-18-1"/>
+          <path d="M213 92l37 30" stroke-width="13" stroke-linecap="round"/>
+          <circle cx="187" cy="56" r="48" fill="#fff" fill-opacity=".15" stroke-width="7"/>
+          <path stroke="white" d="M158 48Q163 30 179 27" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+    <nav class="lab-tabs" aria-label="Test collections">
+      <a href="../">Microbiology</a><a href="./" aria-current="page">Food authenticity &amp; substitution</a>
+    </nav>
+    <p id="loading" role="status">Loading CFIA samples…</p>
+    <noscript>Turn on JavaScript to filter samples, or open the annual report below.</noscript>
+    <div id="interactive" hidden>
+      <section class="picker" aria-label="Choose a food">
+        <div class="presets" id="foods"></div>
+        <div class="filters" id="filters">
+          <label>Declared name or species<input type="search" id="search" placeholder="Try snapper or Gadus" maxlength="80"></label>
+          <label>Sampled in<select id="province"></select></label>
+          <button id="reset">Clear filters</button>
+        </div>
+      </section>
+      <section class="assessment" aria-label="Lab assessments">
+        <div>
+          <p class="eyebrow" id="subject"></p>
+          <h2 id="question"></h2>
+          <p role="status" id="base"></p>
+          <div id="keys"></div>
+        </div>
+        <div class="tray">
+          <div id="marks" aria-hidden="true"></div>
+          <p id="caution">CFIA targeted higher-risk situations. These samples cannot tell us how often shoppers encounter mislabelled food or establish intent.</p>
+        </div>
+      </section>
+      <section class="records">
+        <div class="heading">
+          <h2 id="resultTitle"></h2>
+          <div class="presets"><button id="copy">Copy link</button><button id="csv">Download CSV</button></div>
+        </div>
+        <p role="status" id="message"></p>
+        <p id="how"></p>
+        <p id="citation"></p>
+        <div id="list"></div>
+        <button id="more">Show more samples</button>
+      </section>
+    </div>
+    <section class="source">
+      <h2>Which samples count?</h2>
+      <p>In the <a href="https://inspection.canada.ca/en/about-cfia/science-and-research-cfia/our-research-and-publications/food-fraud-report-2025#a6">CFIA Food Fraud Annual Report, 2024–25</a>, inspectors assessed 640 targeted samples. We show 540 individual records across six data files, plus summary counts for maple syrup and other expensive oils. The separate marketplace surveys and label checks are excluded.</p>
+      <p>For fish, 7 of 70 samples were unsatisfactory. CFIA reports the name on the label but the fish file does not identify the species the lab found. The sampling province is where a sample was taken. It cannot identify where a problem arose.</p>
+      <details><summary>Assessment codes, source differences and licence</summary>
+        <p>S means satisfactory. U-I means unsatisfactory. INV means investigative, requiring further review. For juice we use the CSV’s 152 satisfactory, 12 unsatisfactory and 8 investigative samples. The report’s food chart gives 151, 12 and 9 respectively. The six CSVs plus the two summaries agree with CFIA’s overall 550, 82 and 8.</p>
+        <p>Search covers product or declared floral source and declared species. The CSV export uses trimmed English fields, full province names and the source link. Open the original files for bilingual labels and additional test details.</p>
+        <p>Checked December 24, 2026. Contains information under the <a href="https://open.canada.ca/en/open-government-licence-canada/">Open Government Licence – Canada</a>.</p>
+      </details>
+    </section>
+    <aside>Decoding a package? <a href="https://coolcode.ca/maplelabel/">Explore Canadian origin claims in Maple Label →</a></aside>
+    <p class="privacy">Search and exports run on your device. Copied links include the search and filters. <a href="https://coolcode.ca/">CoolCode.ca</a></p>
+  </main>
+  <footer>By Jeffrey Dyer · {{ISSUE_LINK}}</footer>
+</body>
+</html>

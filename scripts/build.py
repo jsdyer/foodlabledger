@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 
 from navigation import finish_navigation
 from ledger import check_snapshot
+from authenticity import verify as verify_authenticity
 from search_metadata import add_search_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -103,7 +104,13 @@ def render_page(page, tool, asset_prefix):
         "temporalCoverage": "2024-04-01/2025-03-31",
         "license": "https://open.canada.ca/en/open-government-licence-canada/",
     }
-    return add_search_metadata(page, tool, category="EducationalApplication", datasets=[dataset])
+    datasets = [dataset]
+    if tool['url'].endswith('/authenticity/'):
+        source = 'https://inspection.canada.ca/en/about-cfia/science-and-research-cfia/our-research-and-publications/food-fraud-report-2025'
+        datasets = [dict(dataset, url=source, name="Food fraud annual report 2024–25",
+                         description="Targeted food authenticity samples and assessments.",
+                         **{'@id': source})]
+    return add_search_metadata(page, tool, category="EducationalApplication", datasets=datasets)
 
 
 def build(root=ROOT):
@@ -118,6 +125,12 @@ def build(root=ROOT):
         stage = Path(temporary) / "site"
         shutil.copytree(web, stage)
         check_snapshot(stage)
+        auth = stage / 'authenticity'
+        verify_authenticity(auth)
+        template = auth / "index.html"
+        subtool = dict(tool, url=tool["url"] + "authenticity/", title="Food authenticity",
+                       description="Search CFIA food authenticity tests by declared species, food and sampling province.")
+        template.write_text(render_page(template.read_text(encoding="utf-8"), subtool, "../"), encoding="utf-8")
         index = stage / "index.html"
         page = index.read_text(encoding="utf-8")
         common = read_common_pages(root)

@@ -1,0 +1,38 @@
+#foods {gap:6px}
+.filters {display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:12px;margin-top:12px}
+.filters label {font-weight:650;font-size:.88rem;min-width:0}
+.filters input,.filters select,.filters button {display:block;height:45px;margin-top:4px}
+.filters input {font:400 1rem system-ui;width:100%;color:var(--ink);border-radius:9px;border:1px solid #af9dad;padding:9px}
+.assessment {margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.assessment .eyebrow {color:#ffd788}
+.assessment h2 {font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0}
+.tray {display:flex;align-items:center;flex-direction:column;justify-content:center;gap:1rem}
+#marks {display:grid;grid-template-columns:repeat(20,1fr);gap:5px;width:100%;max-width:440px}
+#marks i,#keys i {display:block;aspect-ratio:1;border-radius:50%;background:var(--mint)}
+#marks .bad,#keys .bad {border-radius:20%;background:var(--peach)}
+#marks .review,#keys .review {background:#ffd45f;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+#marks .dim {opacity:.16}
+#keys {display:grid;gap:7px;margin-top:14px}
+#keys button {display:grid;grid-template-columns:16px 1fr auto;gap:.65rem;align-items:center;text-align:left;background:#5b375f;color:white;border:1px solid #865e8a}
+#keys button:hover:not(:disabled),#keys button[aria-pressed=true] {background:white;color:var(--wine)}
+#keys i {border:1px solid #58255888}
+#keys span {font-size:.8rem}
+#caution {font-size:.92rem;max-width:48ch;color:#fff2dd}
+#citation,#how {margin:.6rem 0}
+#more {margin-top:14px}
+#list summary {overflow-wrap:anywhere}
+@media(max-width:730px){
+ .assessment {grid-template-columns:1fr;gap:16px}
+ .filters {grid-template-columns:1fr auto;gap:8px}
+ .filters label:first-child {grid-column:1/-1}
+ #marks {gap:3px}
+ #foods button {padding:6px 9px;min-height:37px}
+ .mast .still {display:block;width:20%;top:18px}
+ .mast h1 {max-width:79%;font-size:clamp(1.56rem,7vw,3rem)}
+}
+@media(max-width:420px){#keys button {font-size:.84rem;gap:6px;padding:7px}}
+@media print {#keys button,#caution,.assessment .eyebrow {color:black!important}#marks {print-color-adjust:exact}}
+@media(prefers-reduced-motion:no-preference) {
+  #marks i {animation:drop-in .23s ease-out}
+  @keyframes drop-in {from {transform:scale(.6)} to {transform:scale(1)}}
+}

@@ -6,9 +6,24 @@ Look up what Canadian Food Inspection Agency laboratories tested, what they meas
 
 <!-- coolcode:guide -->
 Choose pasteurized milk cheese and select E. coli count. The file contains 538 results for that test, including 15 marked unsatisfactory. A sample can produce several results, so those figures cannot establish how often shoppers encounter a problem.
+In [Food authenticity](https://coolcode.ca/foodlabledger/authenticity/), select Unsatisfactory to see seven of 70 targeted fish samples. Search a declared name or species and narrow by sampling province. CFIA’s targeted results cannot estimate a national substitution rate.
 <!-- /coolcode:guide -->
 
 **Copy link** preserves filters in a URL fragment. **Download matching CSV** includes all matching rows across pages. The export uses English column names and preserves original bilingual values. Spreadsheet-sensitive cells beginning with a formula character get a leading apostrophe. Use the linked CFIA downloads for the unmodified files.
+
+## Food authenticity and species substitution
+
+[Explore the six files](https://coolcode.ca/foodlabledger/authenticity/) · [Look up red snapper](https://coolcode.ca/foodlabledger/authenticity/?food=fish#search=snapper&province=Ontario) · [Maple syrup totals](https://coolcode.ca/foodlabledger/authenticity/?food=maple-syrup)
+
+The [2024–25 CFIA food fraud report](https://inspection.canada.ca/en/about-cfia/science-and-research-cfia/our-research-and-publications/food-fraud-report-2025#a6) covers 640 targeted samples. The six linked CSVs cover fish, meat, juice, honey, olive oil and grated hard cheese. Their 540 individual samples are searchable. Maple syrup (43) and other expensive oils (57) appear as separate report totals only. The original 20,486 microbiology results remain separate. Marketplace surveys and label checks are outside this view.
+
+Every shape represents one sample. The denominator is the number matching the selected food, search and sampling province before an assessment is selected. A species on a label is a declaration. The fish file does not identify replacement species. Sampling location cannot establish where a problem arose. A targeted unsatisfactory result alone cannot establish intent or estimate a population rate. Juice has 152 satisfactory, 12 unsatisfactory and 8 investigative CSV rows. The chart instead gives 151, 12 and 9. Using the CSV, the combined counts reconcile with the overall 550, 82 and 8 in the report.
+
+### Expand or customize the authenticity snapshot
+
+The six source URLs, bilingual field names and file digests are in `web/authenticity/sources.json`. Run `python3 scripts/authenticity.py` to verify and rebuild all six or supply `--from-dir DIRECTORY` with files named after their source keys, such as `fish.csv`. Only the sample assessment is counted. Fields are trimmed, provinces expanded and empty trailing records skipped. The interface uses English fields. CFIA’s original CSVs carry the complete bilingual fields and additional measurements. The download exports filtered rows only. Search stays in the URL fragment, with the public food category in the query string.
+
+For a new edition preserve this capture first. Review header and assessment changes, pin file digests, compare `EXPECTED` with independently tallied sample IDs and update `SNAPSHOT` after checking the result. Check both report summaries in `web/authenticity/model.mjs`, source notes, dates, metadata and tests. Use the build and publication steps below. This is a fixed edition checked December 24, 2026. Contains information under the Open Government Licence – Canada.
 
 ## Reading the figures
 

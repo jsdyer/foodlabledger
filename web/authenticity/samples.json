@@ -1,0 +1,5414 @@
+{
+  "fish": [
+    {
+      "id": "2025FCP-0000018151-4",
+      "province": "Quebec",
+      "product": "Cod",
+      "origin": "Iceland",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000020139-4",
+      "province": "Newfoundland and Labrador",
+      "product": "Atlantic salmon",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000022474-4",
+      "province": "Ontario",
+      "product": "Salmon",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000024827-4",
+      "province": "Newfoundland and Labrador",
+      "product": "Atlantic salmon",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000025864-4",
+      "province": "Ontario",
+      "product": "Pacific cod",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000025873-4",
+      "province": "Ontario",
+      "product": "Pacific cod",
+      "origin": "United States",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000029612-4",
+      "province": "Newfoundland and Labrador",
+      "product": "Atlantic salmon",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032516-4",
+      "province": "Ontario",
+      "product": "Haddock",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032703-4",
+      "province": "Ontario",
+      "product": "Atlantic salmon",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032710-4",
+      "province": "Ontario",
+      "product": "Atlantic salmon",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032717-4",
+      "province": "Ontario",
+      "product": "Cod",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000042421-4",
+      "province": "Alberta",
+      "product": "Tuna",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000048253-4",
+      "province": "Saskatchewan",
+      "product": "Greenland halibut",
+      "origin": "Norway",
+      "trade": "Retail",
+      "species": "Reinharditus hippoglossiudes",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000051143-4",
+      "province": "New Brunswick",
+      "product": "Cod",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000053736-4",
+      "province": "Saskatchewan",
+      "product": "Walleye",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000055288-4",
+      "province": "Ontario",
+      "product": "Cod",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000058871-4",
+      "province": "Alberta",
+      "product": "Ocean perch",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000058872-4",
+      "province": "Alberta",
+      "product": "Atlantic salmon",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000020109-4",
+      "province": "New Brunswick",
+      "product": "Arctic char",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Salvelinus alpinus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000021588-4",
+      "province": "Ontario",
+      "product": "Yellow pickerel",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Sander vitreus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000022936-4",
+      "province": "Ontario",
+      "product": "Pompano",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Trachinotus ovatus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000023181-4",
+      "province": "Quebec",
+      "product": "Haddock",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Melanogrammus aeglefinus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000024877-4",
+      "province": "Nova Scotia",
+      "product": "Atlantic salmon",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Salmo salar",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000025701-4",
+      "province": "British Columbia",
+      "product": "Yellow croaker",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Larimichthys polyactis",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000025931-4",
+      "province": "Saskatchewan",
+      "product": "Chum salmon",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Oncorhynchus keta",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FFI-0000027621-4",
+      "province": "Ontario",
+      "product": "Parrot fish",
+      "origin": "Viet Nam",
+      "trade": "Import",
+      "species": "Scaridae",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000028294-4",
+      "province": "Ontario",
+      "product": "Ponyfish",
+      "origin": "Viet Nam",
+      "trade": "Import",
+      "species": "Gazza",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FFI-0000028346-4",
+      "province": "Ontario",
+      "product": "Red snapper",
+      "origin": "Viet Nam",
+      "trade": "Import",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FFI-0000028666-4",
+      "province": "Ontario",
+      "product": "Tilapia",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Oreochromis niloticus",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FFI-0000029033-4",
+      "province": "British Columbia",
+      "product": "Halibut",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Hippoglossus stenolepis",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000029803-4",
+      "province": "Ontario",
+      "product": "Haddock",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Melanogrammus aeglefinus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000030283-4",
+      "province": "Ontario",
+      "product": "Yellowfin sole",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Limanda aspera",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000030392-4",
+      "province": "Ontario",
+      "product": "Pacific cod",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Gadus macrocephalus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000030681-4",
+      "province": "British Columbia",
+      "product": "Basa",
+      "origin": "Viet Nam",
+      "trade": "Import",
+      "species": "Pangasius hypophthalmus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000030909-4",
+      "province": "Alberta",
+      "product": "Pacific cod",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Gadus macrocephalus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000033209-4",
+      "province": "Quebec",
+      "product": "Atlantic cod",
+      "origin": "Iceland",
+      "trade": "Import",
+      "species": "Gadus morhua",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000034892-4",
+      "province": "Ontario",
+      "product": "Yellowfin tuna",
+      "origin": "India",
+      "trade": "Import",
+      "species": "Thunnus albacares",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000037312-4",
+      "province": "Nova Scotia",
+      "product": "Patagonian toothfish",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Dissostichus eleginoides",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FFI-0000041308-4",
+      "province": "New Brunswick",
+      "product": "Arctic char",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Salvelinus alpinus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000041765-4",
+      "province": "British Columbia",
+      "product": "Pacific halibut",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Hippoglossus stenolepsis",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000046942-4",
+      "province": "British Columbia",
+      "product": "Atlantic salmon",
+      "origin": "Chile",
+      "trade": "Import",
+      "species": "Salmo salar",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000052236-4",
+      "province": "Ontario",
+      "product": "Kingfish",
+      "origin": "Chinese Taipei",
+      "trade": "Import",
+      "species": "Scomberomorus cavalla/Commerson",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FFI-0000052582-4",
+      "province": "Quebec",
+      "product": "Mahi-mahi",
+      "origin": "Peru",
+      "trade": "Import",
+      "species": "Coryphaena hippurus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000055536-4",
+      "province": "Nova Scotia",
+      "product": "Atlantic salmon",
+      "origin": "Denmark",
+      "trade": "Import",
+      "species": "Salmo salar",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000056442-4",
+      "province": "Quebec",
+      "product": "Pacific Cod",
+      "origin": "Indonesia",
+      "trade": "Import",
+      "species": "Gadus macrocephalus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000060676-4",
+      "province": "Ontario",
+      "product": "Yellow pickerel",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Sander vitreus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000060683-4",
+      "province": "Ontario",
+      "product": "European yellow perch",
+      "origin": "Estonia",
+      "trade": "Import",
+      "species": "Perca falvescens",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000061339-4",
+      "province": "Nova Scotia",
+      "product": "Pollock",
+      "origin": "Faroe Islands",
+      "trade": "Import",
+      "species": "Pollachius virens",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000061691-4",
+      "province": "British Columbia",
+      "product": "Albacore tuna",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Thunnus alalunga / Thunnus germo",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000067972-4",
+      "province": "Quebec",
+      "product": "Atlantic cod",
+      "origin": "Iceland",
+      "trade": "Import",
+      "species": "Gadus morhua",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FFI-0000068765-4",
+      "province": "Alberta",
+      "product": "Rainbow Trout",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Oncorhynchus mykiss",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000000257-4",
+      "province": "Manitoba",
+      "product": "Cod",
+      "origin": "Iceland",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000001268-4",
+      "province": "Alberta",
+      "product": "Mahi-mahi",
+      "origin": "Philippines",
+      "trade": "Retail",
+      "species": "Coryphaena hippurus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000001270-4",
+      "province": "Alberta",
+      "product": "Swordfish",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010280-4",
+      "province": "Quebec",
+      "product": "Cod",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010295-4",
+      "province": "Quebec",
+      "product": "Cod",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010310-4",
+      "province": "Quebec",
+      "product": "Tuna",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010320-4",
+      "province": "Quebec",
+      "product": "Cod",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000012413-4",
+      "province": "Quebec",
+      "product": "Sole",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000014925-4",
+      "province": "Manitoba",
+      "product": "Halibut",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000000730-4",
+      "province": "Alberta",
+      "product": "Basa",
+      "origin": "Viet Nam",
+      "trade": "Import",
+      "species": "Pangasius hypophthalmus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000002372-4",
+      "province": "Ontario",
+      "product": "Yellow pickerel",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Sander vitreus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000004399-4",
+      "province": "Nova Scotia",
+      "product": "Cod",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000004761-4",
+      "province": "Nova Scotia",
+      "product": "Cod",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Not declared - Non déclarée",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000007705-4",
+      "province": "British Columbia",
+      "product": "Atlantic salmon",
+      "origin": "Norway",
+      "trade": "Import",
+      "species": "Salmo samar",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000008118-4",
+      "province": "British Columbia",
+      "product": "Shortraker rockfish",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Sebastes borealis",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000009383-4",
+      "province": "British Columbia",
+      "product": "Sockeye salmon",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Oncorhynchus nerka",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000012243-4",
+      "province": "British Columbia",
+      "product": "Albacore tuna",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Thunnus alalunga / Thunnus germo",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000013755-4",
+      "province": "British Columbia",
+      "product": "Pacific cod",
+      "origin": "China",
+      "trade": "Import",
+      "species": "Gadus macrocephalus",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FFI-0000014917-4",
+      "province": "British Columbia",
+      "product": "Albacore tuna",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Thunnus alalunga / Thunnus germo",
+      "note": "",
+      "status": "S"
+    }
+  ],
+  "meat": [
+    {
+      "id": "2024FMT-0000017910-4",
+      "province": "Ontario",
+      "product": "Pork sausage",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000019071-4",
+      "province": "Quebec",
+      "product": "Bison burger",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Bison",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000018712-4",
+      "province": "Quebec",
+      "product": "Beef steak strip",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000019170-4",
+      "province": "Quebec",
+      "product": "Pork bologna",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000019321-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000019276-4",
+      "province": "Saskatchewan",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000020296-4",
+      "province": "Alberta",
+      "product": "Beef wiener",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000020133-4",
+      "province": "Newfoundland and Labrador",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000020257-4",
+      "province": "Alberta",
+      "product": "Pork dumpling",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000023123-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000024038-4",
+      "province": "Manitoba",
+      "product": "Beef jerky",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000024893-4",
+      "province": "Quebec",
+      "product": "Beef sausage",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000024863-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000024822-4",
+      "province": "Newfoundland and Labrador",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000025997-4",
+      "province": "Quebec",
+      "product": "Beef ravioli",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000025882-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000025880-4",
+      "province": "Ontario",
+      "product": "Ground pork",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Pork",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FMT-0000026314-4",
+      "province": "Ontario",
+      "product": "Beef sausage",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000027501-4",
+      "province": "Ontario",
+      "product": "Ground pork",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000027508-4",
+      "province": "Ontario",
+      "product": "Beef meatball",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000027519-4",
+      "province": "Quebec",
+      "product": "Turkey breast",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Turkey",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000028109-4",
+      "province": "Quebec",
+      "product": "Pork country pâté",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000029614-4",
+      "province": "Newfoundland and Labrador",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000029936-4",
+      "province": "Quebec",
+      "product": "Ground bison",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Bison",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000029932-4",
+      "province": "Quebec",
+      "product": "Pork tortellini",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000030338-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000029523-4",
+      "province": "Ontario",
+      "product": "Lamb patties",
+      "origin": "New Zealand",
+      "trade": "Retail",
+      "species": "Lamb",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000029520-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032164-4",
+      "province": "Saskatchewan",
+      "product": "Beef and pork sausage",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef and pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000032343-4",
+      "province": "Ontario",
+      "product": "Beef meatball",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032647-4",
+      "province": "Ontario",
+      "product": "Ground pork",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032661-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032641-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000032931-4",
+      "province": "British Columbia",
+      "product": "Beef and pork sausage",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef and pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000035878-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000038968-4",
+      "province": "Quebec",
+      "product": "Pork bacon",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000040401-4",
+      "province": "Quebec",
+      "product": "Beef steak strip",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000041425-4",
+      "province": "Quebec",
+      "product": "Beef salami",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000043725-4",
+      "province": "Ontario",
+      "product": "Chorizo sausage",
+      "origin": "United States",
+      "trade": "Retail",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000044434-4",
+      "province": "Ontario",
+      "product": "Ground veal",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Veal",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000044506-4",
+      "province": "Ontario",
+      "product": "Pork mortadella",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000045044-4",
+      "province": "British Columbia",
+      "product": "Sliced beef",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000048653-4",
+      "province": "Alberta",
+      "product": "Beef jerky",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000046025-4",
+      "province": "Alberta",
+      "product": "Ground bison",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Bison",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000050481-4",
+      "province": "Alberta",
+      "product": "Ground beef",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000054093-4",
+      "province": "Alberta",
+      "product": "Beef patty",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000055489-4",
+      "province": "Alberta",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000055295-4",
+      "province": "Ontario",
+      "product": "Beef sausage",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000056584-4",
+      "province": "Alberta",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000057541-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000059000-4",
+      "province": "Manitoba",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000056973-4",
+      "province": "Nova Scotia",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000060023-4",
+      "province": "Ontario",
+      "product": "Bone-in chicken breast",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Chicken",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000061289-4",
+      "province": "Quebec",
+      "product": "Ground pork",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000063555-4",
+      "province": "British Columbia",
+      "product": "Ground beef",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000063719-4",
+      "province": "Alberta",
+      "product": "Pork sausage",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000065101-4",
+      "province": "Alberta",
+      "product": "Pork hotdog",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000066046-4",
+      "province": "New Brunswick",
+      "product": "Ham loaf",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000065838-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FMT-0000066510-4",
+      "province": "British Columbia",
+      "product": "Ground beef",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000000256-4",
+      "province": "Manitoba",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000001560-4",
+      "province": "Ontario",
+      "product": "Beef burger",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000002940-4",
+      "province": "Ontario",
+      "product": "Chevapi",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef, Veal and Lamb",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000003656-4",
+      "province": "Ontario",
+      "product": "Chicken nugget",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Chicken",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000003962-4",
+      "province": "Ontario",
+      "product": "Chicken roll",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Chicken",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000004783-4",
+      "province": "Manitoba",
+      "product": "Beef jerky",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef and Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000005520-4",
+      "province": "Ontario",
+      "product": "Boneless pork",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000005648-4",
+      "province": "Quebec",
+      "product": "Cocktail frank",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Chicken and Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000005539-4",
+      "province": "Manitoba",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FMT-0000006618-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000007309-4",
+      "province": "Ontario",
+      "product": "Ground beef",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000008533-4",
+      "province": "Ontario",
+      "product": "Pork sausage",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000008550-4",
+      "province": "Ontario",
+      "product": "Pepperoni turkey, pork and beef",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Turkey, Pork and Beef",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FMT-0000008404-4",
+      "province": "Ontario",
+      "product": "Chicken skewer",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Chicken",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000008433-4",
+      "province": "Ontario",
+      "product": "Pork sausage",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000008894-4",
+      "province": "Ontario",
+      "product": "Pork salami",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000009197-4",
+      "province": "Ontario",
+      "product": "Beef cheeseburger",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000009905-4",
+      "province": "Saskatchewan",
+      "product": "Pork loin",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010405-4",
+      "province": "Alberta",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000011350-4",
+      "province": "Ontario",
+      "product": "Pork sausage",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000012700-4",
+      "province": "Nova Scotia",
+      "product": "Beef meatloaf",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000014146-4",
+      "province": "Ontario",
+      "product": "Chicken poutine",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Chicken",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000014127-4",
+      "province": "Quebec",
+      "product": "Ground pork",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000014308-4",
+      "province": "Quebec",
+      "product": "Pork sausage",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FMT-0000015048-4",
+      "province": "Ontario",
+      "product": "Pork cutlet",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000014944-4",
+      "province": "Manitoba",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010229-4",
+      "province": "Quebec",
+      "product": "Ground pork",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Pork",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010235-4",
+      "province": "Quebec",
+      "product": "Ground Veal",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010270-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010290-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010856-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010928-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010931-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000010937-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FCP-0000017866-4",
+      "province": "Quebec",
+      "product": "Ground beef",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "Beef",
+      "note": "",
+      "status": "S"
+    }
+  ],
+  "juice": [
+    {
+      "id": "2024FCP-0000019158-4",
+      "province": "Nova Scotia",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000029855-4",
+      "province": "Saskatchewan",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "",
+      "note": "Soluble solids and sucrose were higher than the requirements. All other parameters met the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2024FCP-0000041864-4",
+      "province": "Ontario",
+      "product": "Grape juice",
+      "origin": "Chile",
+      "trade": "Retail",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000045825-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000047377-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000047385-4",
+      "province": "Ontario",
+      "product": "Grapefruit juice",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000049646-4",
+      "province": "Alberta",
+      "product": "Cherry juice",
+      "origin": "United Kingdom",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000054680-4",
+      "province": "New Brunswick",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000057883-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000064730-4",
+      "province": "Ontario",
+      "product": "Grapefruit juice",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000018025-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000018755-4",
+      "province": "Ontario",
+      "product": "Grape juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000020004-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000020014-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000021542-4",
+      "province": "Quebec",
+      "product": "Orange juice",
+      "origin": "Türkiye",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000021555-4",
+      "province": "Quebec",
+      "product": "Orange juice",
+      "origin": "Peru",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000021822-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "Azerbaijan",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000021936-4",
+      "province": "Alberta",
+      "product": "Grape juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000023086-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "China",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000027493-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000028928-4",
+      "province": "Ontario",
+      "product": "Lemon juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000029306-4",
+      "province": "Ontario",
+      "product": "Lime juice",
+      "origin": "Peru",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000030314-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000030502-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000031592-4",
+      "province": "Quebec",
+      "product": "Apple juice",
+      "origin": "Poland",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000032010-4",
+      "province": "Ontario",
+      "product": "Cherry juice",
+      "origin": "Ukraine",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000032748-4",
+      "province": "British Columbia",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000032749-4",
+      "province": "British Columbia",
+      "product": "Cherry juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000032750-4",
+      "province": "British Columbia",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000032751-4",
+      "province": "British Columbia",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000032757-4",
+      "province": "British Columbia",
+      "product": "Lime juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000033636-4",
+      "province": "Alberta",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000036947-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Togo",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000039033-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000039046-4",
+      "province": "Alberta",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000039052-4",
+      "province": "Alberta",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000039078-4",
+      "province": "Alberta",
+      "product": "Grapefruit juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000039387-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000039426-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000041705-4",
+      "province": "Nova Scotia",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000043241-4",
+      "province": "Quebec",
+      "product": "Lime juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000043321-4",
+      "province": "Quebec",
+      "product": "Lime juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000043323-4",
+      "province": "Quebec",
+      "product": "Lime juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000043463-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Bulgaria",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000043479-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Bulgaria",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000045322-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Cyprus",
+      "trade": "Import",
+      "species": "",
+      "note": "Citric acid was higher than the requirements. All other parameters met the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2024FPP-0000045423-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Cyprus",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000045617-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Cyprus",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000048385-4",
+      "province": "Ontario",
+      "product": "Lime juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000048405-4",
+      "province": "Ontario",
+      "product": "Lemon juice",
+      "origin": "Italy",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000049106-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000049626-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000049771-4",
+      "province": "Alberta",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000049904-4",
+      "province": "Quebec",
+      "product": "Pomegranate juice",
+      "origin": "Türkiye",
+      "trade": "Import",
+      "species": "",
+      "note": "Malic acid and sorbitol were higher than the requirements. All other parameters met the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2024FPP-0000050209-4",
+      "province": "Ontario",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000051276-4",
+      "province": "British Columbia",
+      "product": "Pomegranate juice",
+      "origin": "Azerbaijan",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000051474-4",
+      "province": "Ontario",
+      "product": "Lime juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000052529-4",
+      "province": "Ontario",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000053926-4",
+      "province": "British Columbia",
+      "product": "Lime juice",
+      "origin": "Islamic Republic of Iran",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000054238-4",
+      "province": "Quebec",
+      "product": "Pineapple juice",
+      "origin": "Republic of Lebanon",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000054538-4",
+      "province": "Quebec",
+      "product": "Cherry juice",
+      "origin": "Armenia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000054579-4",
+      "province": "Quebec",
+      "product": "Pomegranate juice",
+      "origin": "Armenia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000054592-4",
+      "province": "Quebec",
+      "product": "Orange juice",
+      "origin": "Republic of Lebanon",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000056141-4",
+      "province": "Alberta",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000056147-4",
+      "province": "Alberta",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000056152-4",
+      "province": "Alberta",
+      "product": "Lemon juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000056680-4",
+      "province": "Ontario",
+      "product": "Cranberry juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000056821-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "Azerbaijan",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000057248-4",
+      "province": "Nova Scotia",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000057262-4",
+      "province": "Nova Scotia",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000057689-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000059627-4",
+      "province": "Alberta",
+      "product": "Lime juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000059628-4",
+      "province": "Alberta",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000059629-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "Azerbaijan",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000059630-4",
+      "province": "Alberta",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000059631-4",
+      "province": "Alberta",
+      "product": "Lime juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000059926-4",
+      "province": "Quebec",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000059963-4",
+      "province": "Quebec",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000060140-4",
+      "province": "Ontario",
+      "product": "Strawberry juice",
+      "origin": "Poland",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000060145-4",
+      "province": "British Columbia",
+      "product": "Cherry juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000060168-4",
+      "province": "British Columbia",
+      "product": "Cherry juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000060447-4",
+      "province": "Quebec",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000060802-4",
+      "province": "Alberta",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000060915-4",
+      "province": "Alberta",
+      "product": "Lime juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000063141-4",
+      "province": "British Columbia",
+      "product": "Lime juice",
+      "origin": "Islamic Republic of Iran",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000064310-4",
+      "province": "Quebec",
+      "product": "Lime juice",
+      "origin": "Mexico",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000064315-4",
+      "province": "Quebec",
+      "product": "Lemon juice",
+      "origin": "Argentina",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000064896-4",
+      "province": "Quebec",
+      "product": "Lemon juice",
+      "origin": "Spain",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000065069-4",
+      "province": "Quebec",
+      "product": "Lemon juice",
+      "origin": "Spain",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000065832-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000066049-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000066057-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000066058-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000067202-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000067220-4",
+      "province": "New Brunswick",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000067222-4",
+      "province": "New Brunswick",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000067225-4",
+      "province": "New Brunswick",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000067376-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000067787-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "Azerbaijan",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000067962-4",
+      "province": "Ontario",
+      "product": "Cherry juice",
+      "origin": "Georgia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000067973-4",
+      "province": "Ontario",
+      "product": "Cherry juice",
+      "origin": "Georgia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FPP-0000068139-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Philippines",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FPP-0000069364-4",
+      "province": "Saskatchewan",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000003649-4",
+      "province": "Manitoba",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000003659-4",
+      "province": "Manitoba",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000005938-4",
+      "province": "Manitoba",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000006763-4",
+      "province": "Manitoba",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000006856-4",
+      "province": "Manitoba",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000006867-4",
+      "province": "Manitoba",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000007735-4",
+      "province": "New Brunswick",
+      "product": "Grape juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000007747-4",
+      "province": "New Brunswick",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000014053-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Retail",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000002819-4",
+      "province": "British Columbia",
+      "product": "Apple juice",
+      "origin": "Philippines",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000002820-4",
+      "province": "British Columbia",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000002823-4",
+      "province": "British Columbia",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000002826-4",
+      "province": "Alberta",
+      "product": "Grapefruit juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000003310-4",
+      "province": "Ontario",
+      "product": "Apple juice",
+      "origin": "Sierra Leone",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000003444-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "South Africa",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000003452-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "South Africa",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000003455-4",
+      "province": "Alberta",
+      "product": "Grape juice",
+      "origin": "South Africa",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000003522-4",
+      "province": "Quebec",
+      "product": "Pomegranate juice",
+      "origin": "Türkiye",
+      "trade": "Import",
+      "species": "",
+      "note": "The ratio of stable carbon isotopes and sucrose were higher than the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2025FPP-0000004040-4",
+      "province": "Quebec",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000004088-4",
+      "province": "Quebec",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000004340-4",
+      "province": "Quebec",
+      "product": "Noni juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000005151-4",
+      "province": "Quebec",
+      "product": "Lime juice",
+      "origin": "Islamic Republic of Iran",
+      "trade": "Import",
+      "species": "",
+      "note": "Sodium was higher than the requirement. All other parameters met the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2025FPP-0000005216-4",
+      "province": "Quebec",
+      "product": "Pineapple juice",
+      "origin": "Ivory Coast",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000005622-4",
+      "province": "Saskatchewan",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000005640-4",
+      "province": "Saskatchewan",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000005652-4",
+      "province": "Saskatchewan",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000006104-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000006253-4",
+      "province": "Ontario",
+      "product": "Blueberry juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000007015-4",
+      "province": "Quebec",
+      "product": "Pineapple juice",
+      "origin": "Togo",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000007041-4",
+      "province": "Quebec",
+      "product": "Pineapple juice",
+      "origin": "Togo",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000007108-4",
+      "province": "Quebec",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000007178-4",
+      "province": "Ontario",
+      "product": "Cherry juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000007225-4",
+      "province": "British Columbia",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000007232-4",
+      "province": "Ontario",
+      "product": "Cranberry juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000008109-4",
+      "province": "Saskatchewan",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000008770-4",
+      "province": "Quebec",
+      "product": "Grape juice",
+      "origin": "Algeria",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000008784-4",
+      "province": "Quebec",
+      "product": "Pineapple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000008887-4",
+      "province": "Quebec",
+      "product": "Orange juice",
+      "origin": "Morocco",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FPP-0000008912-4",
+      "province": "Quebec",
+      "product": "Apple juice",
+      "origin": "Morocco",
+      "trade": "Import",
+      "species": "",
+      "note": "Malic acid was lower, while citric acid was higher than the requirements. All other parameters met the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2025FPP-0000009068-4",
+      "province": "British Columbia",
+      "product": "Pear juice",
+      "origin": "Republic of Korea",
+      "trade": "Import",
+      "species": "",
+      "note": "Quinic acid and sucrose were higher than the requirements. All other parameters met the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2025FPP-0000009523-4",
+      "province": "Quebec",
+      "product": "Grape juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000009548-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000009558-4",
+      "province": "Alberta",
+      "product": "Grape juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000009646-4",
+      "province": "Quebec",
+      "product": "Grape juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000009968-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "Azerbaijan",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000010230-4",
+      "province": "Alberta",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000010396-4",
+      "province": "Alberta",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000010428-4",
+      "province": "New Brunswick",
+      "product": "Cherry juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000010450-4",
+      "province": "Prince Edward Island",
+      "product": "Pomegranate juice",
+      "origin": "Türkiye",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000010519-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000010556-4",
+      "province": "Ontario",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000011416-4",
+      "province": "Alberta",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000011677-4",
+      "province": "Alberta",
+      "product": "Apple juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000012364-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000012388-4",
+      "province": "Ontario",
+      "product": "Grapefruit juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000012920-4",
+      "province": "Quebec",
+      "product": "Blueberry juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000012925-4",
+      "province": "Ontario",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FPP-0000013084-4",
+      "province": "New Brunswick",
+      "product": "Apple juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000013088-4",
+      "province": "New Brunswick",
+      "product": "Pomegranate juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000013091-4",
+      "province": "New Brunswick",
+      "product": "Blueberry juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000013419-4",
+      "province": "Ontario",
+      "product": "Cherry juice",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000013856-4",
+      "province": "Saskatchewan",
+      "product": "Lemon juice",
+      "origin": "Peru",
+      "trade": "Import",
+      "species": "",
+      "note": "Calcium and sodium were higher than the requirements. All other parameters met the requirements.",
+      "status": "INV"
+    },
+    {
+      "id": "2025FPP-0000013960-4",
+      "province": "Nova Scotia",
+      "product": "Grapefruit juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000013966-4",
+      "province": "Nova Scotia",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000014701-4",
+      "province": "New Brunswick",
+      "product": "Orange juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000014702-4",
+      "province": "New Brunswick",
+      "product": "Cranberry juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000014703-4",
+      "province": "New Brunswick",
+      "product": "Lemon juice",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000014717-4",
+      "province": "Prince Edward Island",
+      "product": "Orange juice",
+      "origin": "Canada",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FPP-0000015781-4",
+      "province": "British Columbia",
+      "product": "Pomegranate juice",
+      "origin": "Islamic Republic of Iran",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    }
+  ],
+  "honey": [
+    {
+      "id": "2024FHN-0000017848-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000018844-4",
+      "province": "Ontario",
+      "product": "Polyflora",
+      "origin": "Germany, India, Spain, Türkiye, Uruguay",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000019366-4",
+      "province": "Ontario",
+      "product": "Wildflower",
+      "origin": "United States",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000020355-4",
+      "province": "Quebec",
+      "product": "Flower",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000020453-4",
+      "province": "Quebec",
+      "product": "Buckwheat",
+      "origin": "China",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000022572-4",
+      "province": "Quebec",
+      "product": "Thyme",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000022310-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000022789-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000022788-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000020849-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000024949-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000024938-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000020851-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000021993-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000021884-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000022303-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000023313-4",
+      "province": "Quebec",
+      "product": "Eucalyptus",
+      "origin": "Spain",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000025433-4",
+      "province": "Ontario",
+      "product": "Mono floral blossom",
+      "origin": "Kingdom of Saudi Arabia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000025733-4",
+      "province": "Ontario",
+      "product": "Multi floral blossom",
+      "origin": "Kingdom of Saudi Arabia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000025535-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000029456-4",
+      "province": "Quebec",
+      "product": "Flower",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000033779-4",
+      "province": "Alberta",
+      "product": "Not declared",
+      "origin": "Ukraine",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000034211-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000037193-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Viet Nam",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000037045-4",
+      "province": "British Columbia",
+      "product": "Not declared",
+      "origin": "Ukraine",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000037664-4",
+      "province": "Ontario",
+      "product": "Coffee flower",
+      "origin": "Brazil",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000037644-4",
+      "province": "Ontario",
+      "product": "Rainforest flower",
+      "origin": "Brazil",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000037679-4",
+      "province": "Ontario",
+      "product": "Eucalyptus",
+      "origin": "Brazil",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000040086-4",
+      "province": "Ontario",
+      "product": "Polyflora",
+      "origin": "Ukraine",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000040418-4",
+      "province": "Ontario",
+      "product": "Brassicaceae, sapindacea, aster-type, burseraceae, mimosa, pudica, helianthus and acacia",
+      "origin": "Germany, Guatemala, Hungary, India, Mexico, Türkiye",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000040471-4",
+      "province": "Ontario",
+      "product": "Brassicaceae, sapindacea, aster-type, burseraceae, mimosa, pudica, helianthus and acacia",
+      "origin": "Germany, India, Spain, Türkiye, Uruguay",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000040449-4",
+      "province": "Ontario",
+      "product": "Brassicaceae, sapindacea, aster-type, burseraceae, mimosa, pudica, helianthus and acacia",
+      "origin": "Germany, India, Spain, Türkiye, Uruguay",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000040439-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Viet Nam",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000042955-4",
+      "province": "Quebec",
+      "product": "Flower and conifer",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000043635-4",
+      "province": "Quebec",
+      "product": "Wildflower",
+      "origin": "Türkiye",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000047925-4",
+      "province": "Alberta",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000047402-4",
+      "province": "Manitoba",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000051419-4",
+      "province": "Saskatchewan",
+      "product": "Blossom Tropical",
+      "origin": "Brazil, India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000051060-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "Argentina, Canada",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000050452-4",
+      "province": "Saskatchewan",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000054868-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000054834-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000056057-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000056242-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Poland",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000053080-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Thailand",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000054216-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Thailand",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000056609-4",
+      "province": "Quebec",
+      "product": "Linden",
+      "origin": "Romania",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000047273-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000058430-4",
+      "province": "Ontario",
+      "product": "Alafar and clover",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000051293-4",
+      "province": "British Columbia",
+      "product": "Alafar and clover",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000058880-4",
+      "province": "Quebec",
+      "product": "Thyme and wild herb",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000060315-4",
+      "province": "Prince Edward Island",
+      "product": "Longan",
+      "origin": "Chinese Taipei",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000058709-4",
+      "province": "Quebec",
+      "product": "Blossom",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000059450-4",
+      "province": "Alberta",
+      "product": "Acacia",
+      "origin": "Kingdom of Saudi Arabia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000059456-4",
+      "province": "Alberta",
+      "product": "Not declared",
+      "origin": "Kingdom of Saudi Arabia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000059520-4",
+      "province": "Alberta",
+      "product": "Black forest",
+      "origin": "Kingdom of Saudi Arabia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000059521-4",
+      "province": "Alberta",
+      "product": "Not declared",
+      "origin": "Kingdom of Saudi Arabia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000053244-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000061073-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000061074-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000061908-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000064292-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000065071-4",
+      "province": "Quebec",
+      "product": "Rosemary blossom",
+      "origin": "Spain",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000062293-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "Thailand",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000065434-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000065430-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000065419-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000065584-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000065767-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "India",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FHN-0000065416-4",
+      "province": "Quebec",
+      "product": "Not declared",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000067323-4",
+      "province": "Ontario",
+      "product": "Not declared",
+      "origin": "Pakistan",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FHN-0000068398-4",
+      "province": "Quebec",
+      "product": "Flower",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FHN-0000000481-4",
+      "province": "Quebec",
+      "product": "Flower and conifer",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FHN-0000004200-4",
+      "province": "British Columbia",
+      "product": "Acacia",
+      "origin": "Türkiye",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FHN-0000004376-4",
+      "province": "British Columbia",
+      "product": "Manuka",
+      "origin": "Australia",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FHN-0000009175-4",
+      "province": "Nova Scotia",
+      "product": "Wildflower",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FHN-0000007570-4",
+      "province": "Quebec",
+      "product": "Flower and conifer",
+      "origin": "Greece",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FHN-0000013150-4",
+      "province": "Alberta",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FHN-0000014361-4",
+      "province": "Nova Scotia",
+      "product": "Wildflower",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FHN-0000014157-4",
+      "province": "Alberta",
+      "product": "Not declared",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FHN-0000015422-4",
+      "province": "Ontario",
+      "product": "Wildflower",
+      "origin": "Ukraine",
+      "trade": "Import",
+      "species": "",
+      "note": "",
+      "status": "S"
+    }
+  ],
+  "olive-oil": [
+    {
+      "id": "2024FCP-0000019703-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000020409-4",
+      "province": "Nova Scotia",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000021135-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000021777-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - organic",
+      "origin": "United States",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000023329-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000022437-4",
+      "province": "Alberta",
+      "product": "Virgin olive oil",
+      "origin": "Syrian Arab Republic",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000025475-4",
+      "province": "Ontario",
+      "product": "Olive oil - first pressed",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000026301-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000026084-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000027199-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - organic",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000026854-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000024638-4",
+      "province": "Nova Scotia",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000028473-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000028996-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Türkiye",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000028574-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000028262-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000030242-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold extraction - organic",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000029973-4",
+      "province": "New Brunswick",
+      "product": "Extra virgin olive oil - organic",
+      "origin": "Egypt",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000029752-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000029508-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Portugal",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032017-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032184-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000031261-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000029891-4",
+      "province": "Alberta",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000032737-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032741-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000032723-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000032845-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000036151-4",
+      "province": "Quebec",
+      "product": "Virgin olive oil",
+      "origin": "Türkiye",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000036145-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Türkiye",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000035841-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000035500-4",
+      "province": "Quebec",
+      "product": "Virgin olive oil",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000035026-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000038858-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000040997-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - organic",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000035731-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000035908-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000042754-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - cold extraction",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000042750-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - cold extraction",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000042188-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Türkiye",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000042187-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Türkiye",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000041847-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "United States",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000041789-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Portugal",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000046057-4",
+      "province": "Saskatchewan",
+      "product": "Extra virgin olive oil",
+      "origin": "Chile",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000045681-4",
+      "province": "Quebec",
+      "product": "Olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000062744-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000047683-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Azerbaijan",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000047907-4",
+      "province": "Quebec",
+      "product": "Virgin Olive Oil",
+      "origin": "Algeria",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000051434-4",
+      "province": "Saskatchewan",
+      "product": "Olive oil",
+      "origin": "India",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000051264-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000050634-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000050606-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000051267-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000051036-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000050121-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000050115-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - organic",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000055495-4",
+      "province": "Alberta",
+      "product": "Extra virgin olive oil",
+      "origin": "United States",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000057348-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold extraction",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000056393-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000056431-4",
+      "province": "Alberta",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000041678-4",
+      "province": "British Columbia",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000048440-4",
+      "province": "British Columbia",
+      "product": "Extra virgin olive oil",
+      "origin": "Azerbaijan",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000048477-4",
+      "province": "British Columbia",
+      "product": "Extra virgin olive oil",
+      "origin": "Azerbaijan",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000058421-4",
+      "province": "British Columbia",
+      "product": "Extra virgin olive oil",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000058411-4",
+      "province": "British Columbia",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000054789-4",
+      "province": "British Columbia",
+      "product": "Extra virgin olive oil",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000059796-4",
+      "province": "Alberta",
+      "product": "Extra virgin olive oil",
+      "origin": "Türkiye",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000061218-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000061776-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000062248-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Türkiye",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000061857-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil - cold pressed",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000064910-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000065364-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Tunisia",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FCP-0000067474-4",
+      "province": "Saskatchewan",
+      "product": "Extra virgin olive oil",
+      "origin": "Greece",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FCP-0000070280-4",
+      "province": "Alberta",
+      "product": "Extra virgin olive oil",
+      "origin": "Portugal",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000001277-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - organic",
+      "origin": "Tunisia",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000001378-4",
+      "province": "Manitoba",
+      "product": "Extra virgin olive oil",
+      "origin": "South Africa",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000001393-4",
+      "province": "Manitoba",
+      "product": "Extra virgin olive oil",
+      "origin": "South Africa",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000001389-4",
+      "province": "Manitoba",
+      "product": "Olive oil",
+      "origin": "South Africa",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000004144-4",
+      "province": "Saskatchewan",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000009294-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil",
+      "origin": "Lebanon",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FCP-0000014532-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "South Africa",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000014033-4",
+      "province": "Ontario",
+      "product": "Extra virgin olive oil",
+      "origin": "Italy",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000014396-4",
+      "province": "Quebec",
+      "product": "Extra virgin olive oil - cold extraction",
+      "origin": "Spain",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000016980-4",
+      "province": "Quebec",
+      "product": "Virgin olive oil",
+      "origin": "Algeria",
+      "trade": "",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    }
+  ],
+  "cheese": [
+    {
+      "id": "2024FDY-0000017734-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000021859-4",
+      "province": "Alberta",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000022116-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000024060-4",
+      "province": "Alberta",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000025440-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000030425-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000031396-4",
+      "province": "British Columbia",
+      "product": "Romano",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000031399-4",
+      "province": "British Columbia",
+      "product": "Parmesan",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000032806-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000036085-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FDY-0000037688-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FDY-0000042438-4",
+      "province": "Alberta",
+      "product": "Romano",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000046314-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000046858-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000063333-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000067448-4",
+      "province": "Prince Edward Island",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000068692-4",
+      "province": "Quebec",
+      "product": "Parmigiano Reggiano",
+      "origin": "Italy",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000068675-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000068940-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000069545-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FDY-0000069547-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000069544-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000000317-4",
+      "province": "Manitoba",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FDY-0000000487-4",
+      "province": "Alberta",
+      "product": "Queso Lianero Rallado",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000002385-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2025FDY-0000004117-4",
+      "province": "Manitoba",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000005826-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000009855-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FCP-0000009863-4",
+      "province": "Quebec",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000010156-4",
+      "province": "New Brunswick",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000010150-4",
+      "province": "New Brunswick",
+      "product": "Parmesan",
+      "origin": "United States",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000011958-4",
+      "province": "Ontario",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000013975-4",
+      "province": "Nova Scotia",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2025FDY-0000015032-4",
+      "province": "New Brunswick",
+      "product": "Parmesan",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000049255-4",
+      "province": "British Columbia",
+      "product": "Parmesan Product (Produit)",
+      "origin": "Australia",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "U-I"
+    },
+    {
+      "id": "2024FDY-0000049241-4",
+      "province": "British Columbia",
+      "product": "Parmesan Product (Produit)",
+      "origin": "Australia",
+      "trade": "Imports",
+      "species": "",
+      "note": "",
+      "status": "S"
+    },
+    {
+      "id": "2024FDY-0000039553-4",
+      "province": "Alberta",
+      "product": "Parmesan Product (Produit)",
+      "origin": "Canada",
+      "trade": "Domestic",
+      "species": "",
+      "note": "",
+      "status": "S"
+    }
+  ]
+}
