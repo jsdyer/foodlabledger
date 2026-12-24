@@ -6,7 +6,7 @@ Look up what Canadian Food Inspection Agency laboratories tested, what they meas
 
 <!-- coolcode:guide -->
 Choose pasteurized milk cheese and select E. coli count. The file contains 538 results for that test, including 15 marked unsatisfactory. A sample can produce several results, so those figures cannot establish how often shoppers encounter a problem.
-In [Food authenticity](https://coolcode.ca/foodlabledger/authenticity/), select Unsatisfactory to see seven of 70 targeted fish samples. Search a declared name or species and narrow by sampling province. CFIA’s targeted results cannot estimate a national substitution rate.
+In Food authenticity, select Unsatisfactory to see seven of 70 targeted fish samples. Search a declared name or species and narrow by sampling province. CFIA’s targeted results cannot estimate a national substitution rate.
 <!-- /coolcode:guide -->
 
 **Copy link** preserves filters in a URL fragment. **Download matching CSV** includes all matching rows across pages. The export uses English column names and preserves original bilingual values. Spreadsheet-sensitive cells beginning with a formula character get a leading apostrophe. Use the linked CFIA downloads for the unmodified files.
